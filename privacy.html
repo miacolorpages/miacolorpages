@@ -12,13 +12,14 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: December 5, 2026</em></p>
+<p><em>Last updated: December 8, 2026</em></p>
 
 <p>This policy describes how <strong>MiaColorPages Automation</strong> (“the tool”) handles data.
-The tool is a private application used only by the owner of the YouTube channel
-<a href="https://www.youtube.com/channel/UCfIM9Eze2Cj7PfXobSqYJzA">Mia Color Pages</a> to produce and manage that channel's
-videos. It runs on a private server controlled by the channel owner. It has no other users, and it does not collect
-personal data about viewers.</p>
+The tool is a private application used only by the owner of
+<strong>MiaColorPages</strong> to manage their own accounts:
+the YouTube channel <a href="https://www.youtube.com/@MiaColorPages">Mia Color Pages</a>
+and the Pinterest account <a href="https://www.pinterest.com/MiaColorPages/">MiaColorPages</a>.
+The tool has no other users.</p>
 
 <h2>Use of YouTube API Services</h2>
 <p>The tool uses YouTube API Services. By using the tool you agree to the
@@ -26,58 +27,54 @@ personal data about viewers.</p>
 Google's handling of data is described in the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>Which services the tool uses and what data goes to each</h2>
+<h2>Use of the Pinterest API</h2>
+<p>The tool uses the Pinterest API with the permissions boards:read, boards:write, pins:read and pins:write,
+granted by the owner for their own Pinterest account only. It is used to create Pins (images and short
+coloring videos) on the owner's own boards, to save the owner's own Pins to another of their boards,
+and to read the list and analytics of the owner's own boards and Pins.
+Pinterest's handling of data is described in the
+<a href="https://policy.pinterest.com/privacy-policy">Pinterest Privacy Policy</a>.</p>
+
+<h2>What data the tool accesses</h2>
 <ul>
-  <li><strong>YouTube Data API, YouTube Analytics API and YouTube Reporting API (Google).</strong>
-    The channel owner's OAuth authorization for their own channel. The tool uploads the owner's videos and sets their titles,
-    descriptions, thumbnails, translations, playlists, publishing schedule and the owner's own comments. It reads the metadata
-    of the channel's own videos and playlists and the channel's aggregated analytics and reach reports. Analytics are
-    aggregated: they contain no information about individual viewers.</li>
-  <li><strong>Google Drive API (Google), scope <code>drive.file</code>.</strong> The tool can see only the files it creates itself,
-    never the rest of the owner's Drive. It stores free printable PDF versions of the coloring pages, which are shared
-    publicly by link and linked in video descriptions. It also stores nightly backups of the tool's own working state. The
-    keys and tokens in a backup are encrypted with a key held only by the channel owner.</li>
-  <li><strong>Gemini API (Google).</strong> Text prompts that describe a coloring-page scene, plus the page images to be
-    colored or edited. No personal data is included. Google processes this content under the
-    <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>.</li>
-  <li><strong>Claude (Anthropic).</strong> Used for text and planning: video topics, scripts, titles, descriptions,
-    translations, and the layout and Shorts code for each page. It receives the channel's public video metadata, the scripts
-    and the coloring-page images. No viewer data is included. Anthropic processes this content under the terms of the
-    channel owner's Claude account (<a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>).</li>
-  <li><strong>Short.io.</strong> Creates short links that point to the public PDF files. Each link is titled with the video
-    title. Short.io may record anonymous click statistics under its
-    <a href="https://short.io/privacy">privacy policy</a>.</li>
-  <li><strong>Telegram Bot API.</strong> Sends drafts, previews, thumbnails, metadata and status messages to the channel
-    owner's own Telegram chat, and receives the owner's approvals and files. The bot answers no one else
-    (<a href="https://telegram.org/privacy">Telegram Privacy Policy</a>).</li>
+  <li>The owner's authorization tokens (OAuth) for their own YouTube channel, their own Google Drive files
+      created by the tool, and their own Pinterest account.</li>
+  <li>Metadata of the owner's own videos, playlists, comments, boards and Pins, and analytics reports
+      of the owner's own YouTube channel and Pinterest account.</li>
+  <li>Files created by the tool in the owner's Google Drive (printable PDF coloring pages). The tool uses the
+      limited <em>drive.file</em> permission and cannot see any other Drive files.</li>
 </ul>
+<p>The tool does not access any other user's account, channel or Pinterest profile, and it does not collect
+personal data about viewers or Pinterest users.</p>
 
 <h2>How the data is used</h2>
-<p>Only to produce the channel owner's videos and publish them on the owner's channel, and to plan future videos from the
-channel's own published videos and analytics. The data is not sold, not used for advertising and not shared with anyone
-other than the services listed above, each of which receives only what it needs for its part of the work.</p>
+<p>The data is used only to publish the owner's own content: to upload videos and set their titles,
+descriptions, thumbnails, translations, playlists and publishing schedule; to post comments on the
+channel's own videos; to create and schedule Pins on the owner's own Pinterest boards; to share printable
+PDF files; and to plan future content from the owner's own analytics.</p>
 
-<h2>Storage and retention</h2>
+<h2>Services that process the owner's content</h2>
+<p>To do this work the tool sends the owner's own content (texts, images, videos and analytics of the
+owner's accounts, never data about other people) to the following services:</p>
 <ul>
-  <li>OAuth tokens and API keys are stored on the private server, readable only by the tool's own account. They are kept
-    until access is revoked.</li>
-  <li>Working files (scripts, page images, rendered videos, metadata) are stored on the server while a video is in
-    production and for the owner's records afterwards.</li>
-  <li>Backups on the owner's Google Drive are rotated: only the 14 most recent are kept.</li>
-  <li>Server logs contain no tokens or keys and are rotated by the operating system.</li>
+  <li>Google (YouTube, Google Drive, Gemini API for generating illustrations);</li>
+  <li>Pinterest (publishing Pins);</li>
+  <li>Anthropic (Claude, the AI assistant that operates the tool);</li>
+  <li>Short.io (short links to the owner's PDF files);</li>
+  <li>Telegram (messages between the tool and the owner for approving content).</li>
 </ul>
+
+<h2>Storage and sharing</h2>
+<p>Authorization tokens and working files are stored on a private server controlled by the owner,
+with access restricted to the owner. The data is not sold, is not used for advertising, and is not shared
+with anyone other than the services listed above, and only as needed to do the work described here.</p>
 
 <h2>Revoking access and deleting data</h2>
-<ul>
-  <li><strong>Google</strong> (YouTube and Drive): revoke the tool on the
-    <a href="https://myaccount.google.com/permissions">Google security settings page</a>.</li>
-  <li><strong>Gemini API</strong>: delete the key in <a href="https://aistudio.google.com/apikey">Google AI Studio</a>.</li>
-  <li><strong>Short.io</strong>: delete the API key in the Short.io settings.</li>
-  <li><strong>Telegram</strong>: revoke the bot token with @BotFather.</li>
-  <li><strong>Claude</strong>: log the server out of the Claude account.</li>
-</ul>
-<p>After access is revoked, the stored token or key stops working. It is deleted from the server, together with any stored
-API data of that service, within 7 days.</p>
+<p>Access can be revoked at any time: for Google on the
+<a href="https://myaccount.google.com/permissions">Google security settings page</a>,
+and for Pinterest in the Pinterest account settings, in the list of apps that have access to the account.
+When access is revoked, the stored token stops working and is deleted from the server
+together with any stored API data within 7 days.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:i.nurlykaev@gmail.com">i.nurlykaev@gmail.com</a></p>
